@@ -1,0 +1,241 @@
+<mxfile host="app.diagrams.net" agent="ZCode">
+  <diagram id="kb-architecture" name="架构图">
+    <mxGraphModel dx="1768" dy="1016" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;fontColor=#1F2937;" value="个人本地知识库：组成与数据流" vertex="1">
+          <mxGeometry height="30" width="800" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="host" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=8;fontSize=13;fontStyle=1;fillColor=#EEF4FF;strokeColor=#5B7BD5;fontColor=#1F3A8A;" value="主机：使用者自己的电脑（整理、搜索、记忆只在这一台进行）" vertex="1">
+          <mxGeometry height="640" width="880" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ai" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF4E5;strokeColor=#E09B3D;fontColor=#7A4A05;" value="AI 助手（如 Codex）&#xa;加载技能、调用工具&#xa;本身连接云端模型" vertex="1">
+          <mxGeometry height="85" width="210" x="80" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="skill" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E8FF;strokeColor=#9B6BD6;fontColor=#4A1F7A;" value="llm-wiki 技能&#xa;把原件整理成互相链接的知识页面&#xa;（装在用户目录）" vertex="1">
+          <mxGeometry height="85" width="190" x="340" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="obsidian" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#5FA873;fontColor=#14532D;" value="Obsidian&#xa;查看、编辑（电脑版）" vertex="1">
+          <mxGeometry height="70" width="210" x="80" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="kb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=8;fontSize=13;fontStyle=1;fillColor=#FEFCE8;strokeColor=#C9A227;fontColor=#713F12;" value="知识库文件夹 D:\llm-wiki（唯一的事实来源，就是普通文件）" vertex="1">
+          <mxGeometry height="300" width="320" x="340" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="raw" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C9A227;" value="raw\&#xa;资料原件（只读，不改）" vertex="1">
+          <mxGeometry height="60" width="260" x="370" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="wiki" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C9A227;" value="wiki\&#xa;AI 助手写出的知识页面（带出处）" vertex="1">
+          <mxGeometry height="65" width="260" x="370" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C9A227;" value="WIKI.md（规则）　log.md（操作日志）" vertex="1">
+          <mxGeometry height="55" width="260" x="370" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="qmd" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#2F9E6E;fontColor=#065F46;" value="QMD　本地搜索&#xa;只监听 127.0.0.1:8181，通过 MCP 供 AI 助手调用&#xa;索引和模型存在用户目录" vertex="1">
+          <mxGeometry height="95" width="210" x="80" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="am" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#2F9E6E;fontColor=#065F46;" value="agentmemory　记忆服务&#xa;只监听 127.0.0.1:3111&#xa;记住使用者的偏好和以往决定" vertex="1">
+          <mxGeometry height="90" width="210" x="80" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="stHost" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#3B93D1;fontColor=#0C4A6E;" value="Syncthing（主机）&#xa;把整个知识库文件夹&#xa;同步给使用者的其他设备" vertex="1">
+          <mxGeometry height="95" width="190" x="700" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="others" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=8;fontSize=13;fontStyle=1;fillColor=#EEF4FF;strokeColor=#5B7BD5;fontColor=#1F3A8A;" value="使用者的其他设备（手机、平板、其他电脑）" vertex="1">
+          <mxGeometry height="330" width="380" x="960" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="stClient" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#3B93D1;fontColor=#0C4A6E;" value="Syncthing 客户端&#xa;本人的设备选“双向”，给别人的设备选“只接收”" vertex="1">
+          <mxGeometry height="70" width="300" x="1000" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="kbCopy" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFCE8;strokeColor=#C9A227;fontColor=#713F12;" value="知识库文件夹的副本（和主机上是同一个文件夹）" vertex="1">
+          <mxGeometry height="60" width="300" x="1000" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="obsMobile" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#5FA873;fontColor=#14532D;" value="Obsidian（手机版）&#xa;随时查看、随手记" vertex="1">
+          <mxGeometry height="60" width="300" x="1000" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="outside" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=8;fontSize=13;fontStyle=1;dashed=1;dashPattern=8 4;fillColor=#FEF2F2;strokeColor=#D64545;fontColor=#7F1D1D;" value="外部：会离开使用者设备的只有这三样" vertex="1">
+          <mxGeometry height="280" width="380" x="960" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDE2E2;strokeColor=#D64545;fontColor=#7F1D1D;" value="AI 模型服务商&#xa;被整理的原件内容会发送到这里" vertex="1">
+          <mxGeometry height="65" width="300" x="1000" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="hf" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D64545;fontColor=#7F1D1D;" value="Hugging Face（或镜像站）&#xa;只在第一次下载搜索模型时访问，不上传资料" vertex="1">
+          <mxGeometry height="65" width="300" x="1000" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="disc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D64545;fontColor=#7F1D1D;" value="Syncthing 设备发现服务器&#xa;只知道设备编号和网络地址，接触不到资料" vertex="1">
+          <mxGeometry height="50" width="300" x="1000" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="ai" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;endFill=1;strokeColor=#5B6B7F;" target="skill" value="加载技能">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="skill" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;endFill=1;strokeColor=#9B6BD6;strokeWidth=2;" target="kb" value="② 读原件，写出页面">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="obsidian" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#5B6B7F;" target="kb" value="① 放资料、随手记、查看">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="ai" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#2F9E6E;strokeWidth=2;" target="qmd" value="③ 提问时先搜知识库">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="ai" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#2F9E6E;" target="am" value="④ 存取记忆">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="qmd" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=open;dashed=1;strokeColor=#2F9E6E;" target="kb" value="只读，用来建索引">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="stHost" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#3B93D1;strokeWidth=2;" target="kb" value="⑤ 自动同步">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="stHost" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#3B93D1;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="stClient" value="设备之间直接传输，全程加密">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="stClient" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#3B93D1;" target="kbCopy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="obsMobile" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#5FA873;" target="kbCopy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="ai" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=block;endFill=1;strokeColor=#D64545;strokeWidth=2;fontColor=#7F1D1D;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="llm" value="整理时：原件内容会发给模型服务商（唯一出设备的内容）">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="qmd" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=open;dashed=1;strokeColor=#D64545;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="hf" value="首次下载模型">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="stHost" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=11;endArrow=open;dashed=1;strokeColor=#D64545;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="disc" value="找不到对方设备时">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=12;fontColor=#374151;spacing=4;" value="图例：&#xa;实线箭头 = 日常使用时的读写　　带序号的圆圈 = 使用者平时的动作顺序&#xa;虚线 = 辅助或一次性访问　　红色 = 内容会离开使用者的设备&#xa;主机关机或睡眠时：其他设备上的内容照常能看，但不会更新，也用不了提问和记忆" vertex="1">
+          <mxGeometry height="90" width="900" x="40" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-1" parent="1" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;fontColor=#1F2937;" value="你的个人知识库是怎么工作的" vertex="1">
+          <mxGeometry height="40" width="800" x="1619.738540649414" y="409.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=10;fontSize=16;fontStyle=1;fillColor=#EEF4FF;strokeColor=#5B7BD5;strokeWidth=2;fontColor=#1F3A8A;" value="你自己的电脑" vertex="1">
+          <mxGeometry height="520" width="700" x="1619.738540649414" y="479.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;fillColor=#FEF9C3;strokeColor=#C9A227;strokeWidth=2;fontColor=#5B4300;" value="① 把资料放进知识库文件夹" vertex="1">
+          <mxGeometry height="110" width="270" x="1659.738540649414" y="539.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;fillColor=#F3E8FF;strokeColor=#9B6BD6;strokeWidth=2;fontColor=#4A1F7A;" value="② 对 AI 助手说一句“整理新资料”" vertex="1">
+          <mxGeometry height="110" width="270" x="2009.738540649414" y="539.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;fillColor=#FEF9C3;strokeColor=#C9A227;strokeWidth=2;fontColor=#5B4300;" value="整理好的知识页面&#xa;按人物、项目、主题归好，互相链接，每页都注明出自哪份资料" vertex="1">
+          <mxGeometry height="120" width="270" x="2009.738540649414" y="709.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;fillColor=#D1FADF;strokeColor=#2F9E6E;strokeWidth=2;fontColor=#065F46;" value="③ 平时直接提问&#xa;AI 先查这些页面再回答，并告诉你内容出自哪份资料" vertex="1">
+          <mxGeometry height="120" width="270" x="1659.738540649414" y="709.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FFFFFF;strokeColor=#9CA3AF;fontColor=#374151;" value="还有两样功能在后台帮你，都只在这台电脑上运行：&#xa;搜索：资料多了也能很快找到　　记忆：记住你的偏好和以前定过的事" vertex="1">
+          <mxGeometry height="90" width="620" x="1659.738540649414" y="879.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=10;fontSize=16;fontStyle=1;fillColor=#E0F2FE;strokeColor=#3B93D1;strokeWidth=2;fontColor=#0C4A6E;" value="你的手机、平板、其他电脑" vertex="1">
+          <mxGeometry height="330" width="380" x="2359.738540649414" y="479.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;fillColor=#FFFFFF;strokeColor=#3B93D1;strokeWidth=2;fontColor=#0C4A6E;" value="④ 自动同步&#xa;&#xa;知识库的内容自动出现在这些设备上，没网也能看。在手机上随手记的笔记，也会同步回电脑。" vertex="1">
+          <mxGeometry height="230" width="300" x="2399.738540649414" y="539.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=10;fontSize=16;fontStyle=1;dashed=1;dashPattern=8 4;fillColor=#FEF2F2;strokeColor=#D64545;strokeWidth=2;fontColor=#7F1D1D;" value="资料会离开你设备的唯一情况" vertex="1">
+          <mxGeometry height="160" width="380" x="2359.738540649414" y="839.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;fillColor=#FDE2E2;strokeColor=#D64545;strokeWidth=2;fontColor=#7F1D1D;" value="AI 整理资料的时候，读到的资料内容会发给 AI 服务商。&#xa;&#xa;不涉密的工作资料可以放；涉密资料不要放。" vertex="1">
+          <mxGeometry height="90" width="300" x="2399.738540649414" y="889.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-12" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;endArrow=block;endFill=1;strokeColor=#5B6B7F;strokeWidth=2;" target="srHoIDNDEuykTDejcFXv-4" value="交给它">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-13" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;endArrow=block;endFill=1;strokeColor=#9B6BD6;strokeWidth=2;" target="srHoIDNDEuykTDejcFXv-5" value="读完后写出来">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-14" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;endArrow=block;endFill=1;strokeColor=#2F9E6E;strokeWidth=2;" target="srHoIDNDEuykTDejcFXv-6" value="提问时先查这里">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-15" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#3B93D1;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="srHoIDNDEuykTDejcFXv-9" value="全程加密">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-16" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#D64545;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="srHoIDNDEuykTDejcFXv-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-17" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=14;fontColor=#374151;spacing=6;fillColor=#F3F4F6;rounded=1;strokeColor=#9CA3AF;" value="需要知道的两点：&#xa;电脑关机或睡着时，手机上的内容照常能看，但不会更新，也用不了提问。&#xa;AI 的整理可能有错，重要的结论请对照原件。" vertex="1">
+          <mxGeometry height="80" width="1120" x="1619.738540649414" y="1029.4658966064453" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-18" parent="1" style="text;html=1;fontSize=24;fontStyle=1;align=left;verticalAlign=middle;fontColor=#1F2937;" value="个人知识库是怎么工作的" vertex="1">
+          <mxGeometry height="40" width="800" x="1895.2840728759766" y="1793.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=10;fontSize=17;fontStyle=1;fillColor=#EEF4FF;strokeColor=#5B7BD5;strokeWidth=2;fontColor=#1F3A8A;" value="你做的事：只有三个动作" vertex="1">
+          <mxGeometry height="130" width="1100" x="1895.2840728759766" y="1853.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fillColor=#FEF9C3;strokeColor=#C9A227;strokeWidth=2;fontColor=#5B4300;" value="① 把资料放进知识库文件夹" vertex="1">
+          <mxGeometry height="70" width="500" x="1925.2840728759766" y="1898.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fillColor=#F3E8FF;strokeColor=#9B6BD6;strokeWidth=2;fontColor=#4A1F7A;" value="② 对 AI 助手说“整理新资料”" vertex="1">
+          <mxGeometry height="70" width="250" x="2455.2840728759766" y="1898.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fillColor=#D1FADF;strokeColor=#2F9E6E;strokeWidth=2;fontColor=#065F46;" value="③ 平时直接提问" vertex="1">
+          <mxGeometry height="70" width="250" x="2725.2840728759766" y="1898.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=10;fontSize=17;fontStyle=1;fillColor=#F8FAFC;strokeColor=#64748B;strokeWidth=2;fontColor=#1E293B;" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; 你自己的电脑里发生的事：资料都存在一个普通文件夹里，不出这台电脑" vertex="1">
+          <mxGeometry height="430" width="1140" x="1880" y="2020" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fillColor=#F3E8FF;strokeColor=#9B6BD6;strokeWidth=2;fontColor=#4A1F7A;" value="AI 助手&#xa;读资料、写出知识页面；你提问时，它先查这些页面再回答，并说出处" vertex="1">
+          <mxGeometry height="100" width="520" x="2455.2840728759766" y="2123.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=8;fontSize=15;fontStyle=1;fillColor=#FFFBEB;strokeColor=#C9A227;strokeWidth=2;fontColor=#5B4300;" value="知识库文件夹" vertex="1">
+          <mxGeometry height="140" width="1070" x="1925.2840728759766" y="2253.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fillColor=#FEF9C3;strokeColor=#C9A227;strokeWidth=2;fontColor=#5B4300;" value="资料原件&#xa;放进去以后不改" vertex="1">
+          <mxGeometry height="80" width="440" x="1955.2840728759766" y="2298.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fillColor=#FEF9C3;strokeColor=#C9A227;strokeWidth=2;fontColor=#5B4300;" value="整理好的知识页面&#xa;按人物、项目、主题归好，每页都注明出自哪份资料" vertex="1">
+          <mxGeometry height="80" width="510" x="2455.2840728759766" y="2298.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#334155;" value="后台还有“搜索”和“记忆”两个功能帮忙，也只在这台电脑上运行" vertex="1">
+          <mxGeometry height="32" width="480" x="1935.2840728759766" y="2400.0048931884767" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacing=10;fontSize=17;fontStyle=1;dashed=1;dashPattern=8 4;fillColor=#FEF2F2;strokeColor=#D64545;strokeWidth=2;fontColor=#7F1D1D;" value="资料会离开你设备的唯一情况" vertex="1">
+          <mxGeometry height="193.37" width="394.72" x="3040" y="2076.69" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-30" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=15;fontColor=#7F1D1D;spacing=4;" value="AI 整理资料的时候，读到的资料内容会发给 AI 服务商。&#xa;&#xa;不涉密的工作资料可以放；涉密资料不要放。" vertex="1">
+          <mxGeometry height="115" width="260" x="3040.2840728759766" y="2168.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fillColor=#E0F2FE;strokeColor=#3B93D1;strokeWidth=2;fontColor=#0C4A6E;" value="你的手机、平板、其他电脑：④ 知识库的内容自动同步过来，没网也能看；在手机上随手记的笔记，也会同步回电脑" vertex="1">
+          <mxGeometry height="80" width="1070" x="1925.2840728759766" y="2493.3748931884766" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-32" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="srHoIDNDEuykTDejcFXv-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-33" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="srHoIDNDEuykTDejcFXv-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-34" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;labelBackgroundColor=none;endArrow=block;endFill=1;strokeColor=#C9A227;strokeWidth=3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="srHoIDNDEuykTDejcFXv-26" value="放进去">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-35" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;labelBackgroundColor=none;endArrow=block;endFill=1;strokeColor=#9B6BD6;strokeWidth=3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.24;entryY=0;entryDx=0;entryDy=0;" target="srHoIDNDEuykTDejcFXv-24" value="下指令">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-36" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;labelBackgroundColor=none;endArrow=block;endFill=1;strokeColor=#2F9E6E;strokeWidth=3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.76;entryY=0;entryDx=0;entryDy=0;" target="srHoIDNDEuykTDejcFXv-24" value="提问">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-37" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;labelBackgroundColor=none;verticalAlign=bottom;endArrow=block;endFill=1;strokeColor=#C9A227;strokeWidth=3;exitX=0.93;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="srHoIDNDEuykTDejcFXv-24" value="读原件">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-38" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;labelBackgroundColor=none;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#9B6BD6;strokeWidth=3;exitX=0.49;exitY=1.001;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;" target="srHoIDNDEuykTDejcFXv-27" value="写出页面/先查页面">
+          <mxGeometry relative="1" x="0.2466" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="2710.1" y="2270" />
+              <mxPoint x="2710.3" y="2270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-39" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;labelBackgroundColor=none;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#3B93D1;strokeWidth=3;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.734;entryY=0;entryDx=0;entryDy=0;" target="srHoIDNDEuykTDejcFXv-31" value="自动同步，全程加密">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-40" edge="1" parent="1" source="srHoIDNDEuykTDejcFXv-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=13;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;strokeColor=#D64545;strokeWidth=3;fontColor=#7F1D1D;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="srHoIDNDEuykTDejcFXv-29" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="srHoIDNDEuykTDejcFXv-41" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontColor=#374151;spacing=6;fillColor=#F3F4F6;rounded=1;strokeColor=#9CA3AF;" value="需要知道的两点：电脑关机或睡着时，手机上的内容照常能看，但不会更新，也用不了提问。　AI 的整理可能有错，重要的结论请对照原件。" vertex="1">
+          <mxGeometry height="40" width="1390" x="1925.2840728759766" y="2593.3748931884766" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
