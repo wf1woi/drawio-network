@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="ZCode">
   <diagram id="kb-architecture" name="架构图">
-    <mxGraphModel dx="1768" dy="1016" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+    <mxGraphModel dx="1768" dy="1016" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -233,7 +233,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="srHoIDNDEuykTDejcFXv-41" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontColor=#374151;spacing=6;fillColor=#F3F4F6;rounded=1;strokeColor=#9CA3AF;" value="需要知道的两点：电脑关机或睡着时，手机上的内容照常能看，但不会更新，也用不了提问。　AI 的整理可能有错，重要的结论请对照原件。" vertex="1">
-          <mxGeometry height="40" width="1390" x="1925.2840728759766" y="2593.3748931884766" as="geometry" />
+          <mxGeometry height="40" width="900.72" x="1925.28" y="2593.37" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
